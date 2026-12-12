@@ -1,0 +1,70 @@
+name: One-time public README rendering
+on:
+  push:
+    branches: [qa/readme-render-322c7115]
+    paths: ['.github/workflows/readme-render-once.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Observe exact public README
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check playwright==1.51.0
+          mkdir -p evidence
+          python - <<'PY'
+          import json, pathlib, shutil
+          from playwright.sync_api import sync_playwright
+          base="https://github.com/MythologIQ-Labs-LLC/cybersecurity-assessment"
+          ref="322c7115be51fd1fd808bfda1d75f36f5564f8b3"
+          out=pathlib.Path("evidence")
+          results=[]
+          errors=[]
+          with sync_playwright() as p:
+              exe=shutil.which("google-chrome") or shutil.which("chromium")
+              if not exe:
+                  raise RuntimeError("No installed Chromium-compatible browser")
+              browser=p.chromium.launch(executable_path=exe,headless=True,args=["--no-sandbox"])
+              for width,height,scheme in [(1440,900,"light"),(1440,900,"dark"),(390,844,"light"),(390,844,"dark")]:
+                  name=f"{width}-{scheme}"
+                  try:
+                      context=browser.new_context(viewport={"width":width,"height":height},color_scheme=scheme,device_scale_factor=1)
+                      page=context.new_page()
+                      response=page.goto(base+"/tree/"+ref,wait_until="domcontentloaded",timeout=35000)
+                      article=page.locator("article.markdown-body").first
+                      article.wait_for(state="visible",timeout=20000)
+                      article.locator("img[alt^='MythologIQ Labs Cybersecurity Assessment']").first.wait_for(state="visible",timeout=10000)
+                      page.wait_for_function("() => {const i=document.querySelector('article.markdown-body img[alt^=\"MythologIQ Labs Cybersecurity Assessment\"]');return !!(i && i.complete && i.naturalWidth>0)}",timeout=10000)
+                      result=article.evaluate("""a=>({title:a.querySelector('h1')?.innerText,bodyWidth:a.getBoundingClientRect().width,scrollWidth:a.scrollWidth,headings:[...a.querySelectorAll('h2')].map(h=>h.innerText),images:[...a.querySelectorAll('img')].map(i=>({alt:i.alt,loaded:i.complete&&i.naturalWidth>0,width:i.getBoundingClientRect().width,naturalWidth:i.naturalWidth})),tables:[...a.querySelectorAll('table')].map(t=>({width:t.getBoundingClientRect().width,scrollWidth:t.scrollWidth})),links:a.querySelectorAll('a').length,purpose:a.innerText.includes('A starting point for the cybersecurity conversation, not its conclusion.'),readerValue:a.innerText.includes('What you can take away'),firstAssessment:a.innerText.includes('worked discovery example')})""")
+                      result.update(name=name,http_status=response.status if response else None,url=page.url,documentWidth=page.evaluate("document.documentElement.scrollWidth"),viewport=width)
+                      article.screenshot(path=str(out/(name+"-readme.png")),timeout=20000)
+                      article.scroll_into_view_if_needed()
+                      page.screenshot(path=str(out/(name+"-viewport.png")),timeout=20000)
+                      assert result["http_status"]==200 and result["title"]=="Cybersecurity Assessment" and result["purpose"] and result["readerValue"] and result["firstAssessment"],result
+                      assert result["images"][0]["loaded"] and result["images"][0]["naturalWidth"]==1800,result
+                      results.append(result)
+                      context.close()
+                  except Exception as e:
+                      errors.append({"case":name,"error":str(e)})
+              try:
+                  page=browser.new_page()
+                  response=page.goto(base,wait_until="domcontentloaded",timeout=35000)
+                  meta=page.locator('meta[property="og:image"]').first.get_attribute("content",timeout=5000)
+                  print("PUBLIC_OPEN_GRAPH",json.dumps({"status":response.status if response else None,"image_url":meta}))
+              except Exception as e:
+                  print("OPEN_GRAPH_NOT_OBSERVED",str(e))
+              browser.close()
+          receipt={"ref":ref,"cases":results,"errors":errors}
+          (out/"receipt.json").write_text(json.dumps(receipt,indent=2))
+          print(json.dumps(receipt))
+          assert not errors and len(results)==4,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: readme-render-322c7115
+          path: evidence/
+          retention-days: 7
