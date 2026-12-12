@@ -1,4 +1,4 @@
-name: One-time public README rendering
+name: One-time responsive reader qualification
 on:
   push:
     branches: [qa/readme-render-322c7115]
@@ -10,23 +10,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Observe exact public README
+      - name: Qualify exact public README candidate
         run: |
           set -euo pipefail
-          python -m pip install --disable-pip-version-check playwright==1.51.0
+          python -m pip install --disable-pip-version-check playwright==1.51.0 Pillow==11.3.0
           mkdir -p evidence
           python - <<'PY'
-          import json, pathlib, shutil
+          import io, hashlib, json, pathlib, shutil, urllib.request
+          from PIL import Image, ImageOps, ImageChops, ImageStat
           from playwright.sync_api import sync_playwright
           base="https://github.com/MythologIQ-Labs-LLC/cybersecurity-assessment"
-          ref="322c7115be51fd1fd808bfda1d75f36f5564f8b3"
+          ref="92917dafa59cc5fa1d5e473428c5babea89dfb19"
           out=pathlib.Path("evidence")
           results=[]
           errors=[]
+          social={}
           with sync_playwright() as p:
               exe=shutil.which("google-chrome") or shutil.which("chromium")
-              if not exe:
-                  raise RuntimeError("No installed Chromium-compatible browser")
+              assert exe
               browser=p.chromium.launch(executable_path=exe,headless=True,args=["--no-sandbox"])
               for width,height,scheme in [(1440,900,"light"),(1440,900,"dark"),(390,844,"light"),(390,844,"dark")]:
                   name=f"{width}-{scheme}"
@@ -36,15 +37,19 @@ jobs:
                       response=page.goto(base+"/tree/"+ref,wait_until="domcontentloaded",timeout=35000)
                       article=page.locator("article.markdown-body").first
                       article.wait_for(state="visible",timeout=20000)
-                      article.locator("img[alt^='MythologIQ Labs Cybersecurity Assessment']").first.wait_for(state="visible",timeout=10000)
-                      page.wait_for_function("() => {const i=document.querySelector('article.markdown-body img[alt^=\"MythologIQ Labs Cybersecurity Assessment\"]');return !!(i && i.complete && i.naturalWidth>0)}",timeout=10000)
-                      result=article.evaluate("""a=>({title:a.querySelector('h1')?.innerText,bodyWidth:a.getBoundingClientRect().width,scrollWidth:a.scrollWidth,headings:[...a.querySelectorAll('h2')].map(h=>h.innerText),images:[...a.querySelectorAll('img')].map(i=>({alt:i.alt,loaded:i.complete&&i.naturalWidth>0,width:i.getBoundingClientRect().width,naturalWidth:i.naturalWidth})),tables:[...a.querySelectorAll('table')].map(t=>({width:t.getBoundingClientRect().width,scrollWidth:t.scrollWidth})),links:a.querySelectorAll('a').length,purpose:a.innerText.includes('A starting point for the cybersecurity conversation, not its conclusion.'),readerValue:a.innerText.includes('What you can take away'),firstAssessment:a.innerText.includes('worked discovery example')})""")
+                      page.wait_for_function("() => {const a=document.querySelector('article.markdown-body');return !!a && [...a.querySelectorAll('img')].every(i=>i.complete&&i.naturalWidth>0)}",timeout=20000)
+                      result=article.evaluate("""a=>{const b=a.getBoundingClientRect();return {title:a.querySelector('h1')?.innerText,bodyWidth:b.width,scrollWidth:a.scrollWidth,images:[...a.querySelectorAll('img')].map(i=>({alt:i.alt,loaded:i.complete&&i.naturalWidth>0,naturalWidth:i.naturalWidth})),tables:[...a.querySelectorAll('table')].map(t=>({width:t.clientWidth,scrollWidth:t.scrollWidth})),downloadLinks:[...a.querySelectorAll('a')].filter(l=>/^Download C[1-8] ZIP$/.test(l.innerText.trim())).map(l=>({label:l.innerText.trim(),url:l.href,withinArticle:[...l.getClientRects()].every(r=>r.left>=b.left-1&&r.right<=b.right+1)})),purpose:a.innerText.includes('A starting point for the cybersecurity conversation, not its conclusion.'),readerValue:a.innerText.includes('What you can take away'),firstAssessment:a.innerText.includes('worked discovery example')}}""")
                       result.update(name=name,http_status=response.status if response else None,url=page.url,documentWidth=page.evaluate("document.documentElement.scrollWidth"),viewport=width)
                       article.screenshot(path=str(out/(name+"-readme.png")),timeout=20000)
-                      article.scroll_into_view_if_needed()
-                      page.screenshot(path=str(out/(name+"-viewport.png")),timeout=20000)
+                      article.evaluate("a=>window.scrollTo(0,a.getBoundingClientRect().top+window.scrollY-54)")
+                      page.screenshot(path=str(out/(name+"-opening.png")),timeout=20000)
+                      article.get_by_role("heading",name="The eight skills",exact=True).evaluate("a=>window.scrollTo(0,a.getBoundingClientRect().top+window.scrollY-60)")
+                      page.screenshot(path=str(out/(name+"-index.png")),timeout=20000)
                       assert result["http_status"]==200 and result["title"]=="Cybersecurity Assessment" and result["purpose"] and result["readerValue"] and result["firstAssessment"],result
-                      assert result["images"][0]["loaded"] and result["images"][0]["naturalWidth"]==1800,result
+                      assert result["images"][0]["naturalWidth"]==1800 and all(i["loaded"] and i["alt"] for i in result["images"]),result
+                      assert result["documentWidth"]<=width+1 and result["scrollWidth"]<=result["bodyWidth"]+1,result
+                      assert all(t["scrollWidth"]<=t["width"]+1 for t in result["tables"]),result
+                      assert len(result["downloadLinks"])==8 and {x["label"] for x in result["downloadLinks"]}=={f"Download C{i} ZIP" for i in range(1,9)} and all(x["withinArticle"] for x in result["downloadLinks"]),result
                       results.append(result)
                       context.close()
                   except Exception as e:
@@ -53,11 +58,24 @@ jobs:
                   page=browser.new_page()
                   response=page.goto(base,wait_until="domcontentloaded",timeout=35000)
                   meta=page.locator('meta[property="og:image"]').first.get_attribute("content",timeout=5000)
-                  print("PUBLIC_OPEN_GRAPH",json.dumps({"status":response.status if response else None,"image_url":meta}))
+                  assert meta.startswith(("https://repository-images.githubusercontent.com/","https://opengraph.githubassets.com/")),meta
+                  def fetch(url):
+                      req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+                      with urllib.request.urlopen(req,timeout=20) as f:
+                          return f.read(5000000)
+                  og=fetch(meta)
+                  src=fetch("https://raw.githubusercontent.com/MythologIQ-Labs-LLC/cybersecurity-assessment/"+ref+"/assets/social-preview.jpg")
+                  src_hash=hashlib.sha256(src).hexdigest()
+                  assert src_hash=="11f622e74e3ae3ebe51056acbee8959f2199fecc389890211a3c36ab3a5ce927"
+                  a,b=Image.open(io.BytesIO(og)).convert("RGB"),Image.open(io.BytesIO(src)).convert("RGB")
+                  norm=lambda im: ImageOps.fit(im,(320,160),method=Image.Resampling.LANCZOS)
+                  mean=sum(ImageStat.Stat(ImageChops.difference(norm(a),norm(b))).mean)/3
+                  a.save(out/"public-social-preview.png")
+                  social={"status":response.status if response else None,"image_url":meta,"public_sha256":hashlib.sha256(og).hexdigest(),"committed_sha256":src_hash,"public_dimensions":a.size,"committed_dimensions":b.size,"exact_bytes":og==src,"normalized_mean_pixel_error":mean}
               except Exception as e:
-                  print("OPEN_GRAPH_NOT_OBSERVED",str(e))
+                  social={"error":str(e)}
               browser.close()
-          receipt={"ref":ref,"cases":results,"errors":errors}
+          receipt={"ref":ref,"cases":results,"errors":errors,"social":social}
           (out/"receipt.json").write_text(json.dumps(receipt,indent=2))
           print(json.dumps(receipt))
           assert not errors and len(results)==4,errors
@@ -65,6 +83,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: readme-render-322c7115
+          name: readme-responsive-92917daf
           path: evidence/
           retention-days: 7
