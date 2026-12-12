@@ -15,8 +15,21 @@ Start with the skill that matches your immediate decision. Read its instructions
 [![Skills: 8 at v1.0.0](https://img.shields.io/badge/8%20skills-v1.0.0-176e76)](https://github.com/Knapp-Kevin/skillz/releases/tag/authored-38a37861b6c07434d69431b831023cd03216eadb)
 [![Qualification: static reference](https://img.shields.io/badge/qualification-static%20reference-344b64)](https://github.com/Knapp-Kevin/skillz/issues/1066)
 
+## What you can take away
+
+Use the collection to turn an open-ended security concern into a more focused, evidence-informed discussion. It is intended for security and IT practitioners, engineering teams, risk and business owners, and others working with authorized evidence.
+
+| Your situation | A useful starting result |
+| --- | --- |
+| Unsure which systems matter most | A scoped inventory of critical services, dependencies and unresolved ownership questions. |
+| Reviewing recovery, protection or exposure claims | An evidence-linked record of supported claims, gaps and questions requiring validation. |
+| Preparing for incidents or assessing AI workflows | A review of preparedness or workflow controls against approved expectations, with unresolved matters for follow-up. |
+
+These are potential outputs, not guaranteed findings. Start with a specific decision and a small, authorized evidence set. Use the [fictional first assessment](docs/first-assessment.md) to see the expected shape before introducing organizational information.
+
 ## On this page
 
+- [What you can take away](#what-you-can-take-away)
 - [Start here](#start-here)
 - [The eight skills](#the-eight-skills)
 - [Assessment approach](#assessment-approach)
