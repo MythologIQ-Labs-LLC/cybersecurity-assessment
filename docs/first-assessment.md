@@ -1,5 +1,7 @@
 # First assessment
 
+This exercise illustrates how an AI-assisted skill can start or advance a cybersecurity conversation. It is not a comprehensive investigation, a security verdict or a demonstration that the organization is secure.
+
 ## Fictional discovery exercise
 
 Open [Critical Business Infrastructure Discovery](../skills/critical-business-infrastructure-discovery/SKILL.md). Read its authority and scope before giving any material to a host. The following is a fictional illustration, not observed host behavior or a completed organizational assessment.
@@ -10,4 +12,8 @@ Open [Critical Business Infrastructure Discovery](../skills/critical-business-in
 
 **Expected evidence shape:** a scoped service record referencing E-01, a distinct unresolved dependency D-01, the relevant owner role, and an explicit request for validation. Do not invent evidence or characterize D-01 as confirmed. This is an illustrative expected result, not a native run receipt.
 
-The first useful action is to locate the skill, identify its inputs and produce a traceable question for the owner. For real work, obtain separate authorization and use minimized evidence. The assessment does not approve remediation or operational actions.
+## Continue the conversation
+
+The first useful action is to locate the skill, identify its inputs and produce a traceable question for the owner. In this example, D-01 remains unresolved: ask Operations to validate its criticality, seek authorized supporting evidence and examine whether the initial service boundary omitted relevant dependencies. Record what was not examined as well as what was found. Do not assume that the absence of further findings establishes the absence of risk.
+
+The next inquiry may require another skill, a different investigation method or qualified human expertise. For real work, obtain separate authorization and use minimized evidence. Accountable owners and security professionals determine what further work is appropriate; the AI output does not close the investigation or approve remediation or operational actions.

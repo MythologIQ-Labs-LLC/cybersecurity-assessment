@@ -1,6 +1,6 @@
 # Host compatibility
 
-Static packaging results for the eight pinned v1.0.0 packages. No native behavior or effectiveness is established. Use host-specific installation instructions and require separate authorization; this repository does not install anything.
+Static packaging results for the eight pinned v1.0.0 packages. No native behavior or effectiveness is established. Package readiness is not evidence of investigative completeness, reliable AI conclusions or comprehensive cybersecurity coverage. Use host-specific installation instructions and require separate authorization; this repository does not install anything.
 
 | Host profile | All eight packages | Behavior |
 | --- | --- | --- |
