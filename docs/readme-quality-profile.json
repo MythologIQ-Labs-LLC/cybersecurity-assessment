@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "profile": "platinum",
+  "project_identity": "Cybersecurity Assessment",
+  "banner_path": "assets/banner.png",
+  "required_badge_labels": [
+    "License: MIT",
+    "Skills: 8 at v1.0.0",
+    "Qualification: static reference"
+  ],
+  "allowed_badge_targets": [
+    "https://github.com/MythologIQ-Labs-LLC/cybersecurity-assessment/blob/main/LICENSE",
+    "https://github.com/Knapp-Kevin/skillz/releases/tag/authored-38a37861b6c07434d69431b831023cd03216eadb",
+    "https://github.com/Knapp-Kevin/skillz/issues/1066"
+  ],
+  "journey_mode": "read",
+  "exceptions": [],
+  "asset_inventory": [
+    {
+      "path": "assets/banner.png",
+      "status": "newly-committed",
+      "owner": "MythologIQ Labs, authorized original header logo and new project composition",
+      "purpose": "Project-specific README banner",
+      "alt": "MythologIQ Labs Cybersecurity Assessment: evidence-driven discovery, assurance and resilience",
+      "replacement": "Rebind exact bytes and owner approval if changed",
+      "sha256": "12db1170d244b440ef4c80b5f6dcddd1940eea84f51e170e905737435546a6a4"
+    }
+  ]
+}

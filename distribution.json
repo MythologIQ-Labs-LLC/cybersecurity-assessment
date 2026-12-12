@@ -1,0 +1,996 @@
+{
+  "schema_version": 1,
+  "upstream_repository": "Knapp-Kevin/skillz",
+  "source_commit": "38a37861b6c07434d69431b831023cd03216eadb",
+  "manifest_sha256": "009d8d5d06b9435642ac77edb40d7a8d9b096658643f989312d7af1d35611984",
+  "skills": [
+    {
+      "id": "critical-business-infrastructure-discovery",
+      "package_tree_sha": "45ac72261601eb90be9cb499498928128e06f54b",
+      "skill_blob_sha": "e38ff391211a01f1e75e441addabd01c2e75b2b1",
+      "license": "MIT",
+      "canonical": {
+        "asset": "critical-business-infrastructure-discovery.zip",
+        "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery.zip",
+          "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery.zip",
+          "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery.zip",
+          "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery.zip",
+          "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery.zip",
+          "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery.zip",
+          "sha256": "01c8bbfe4a8ba4e1f14e3b2b8ce016b2a5de25c712486bf956b3d51cd52649a6",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery-gemini.zip",
+          "sha256": "f32df622a134bdbe7e4368c3904d67c44952be7ea37d1cfe78f3cd1d6b5e256e",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery-m365.zip",
+          "sha256": "f32df622a134bdbe7e4368c3904d67c44952be7ea37d1cfe78f3cd1d6b5e256e",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery-m365.zip",
+          "sha256": "f32df622a134bdbe7e4368c3904d67c44952be7ea37d1cfe78f3cd1d6b5e256e",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "critical-business-infrastructure-discovery-m365.zip",
+          "sha256": "f32df622a134bdbe7e4368c3904d67c44952be7ea37d1cfe78f3cd1d6b5e256e",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "operational-resilience-and-recovery-feasibility",
+      "package_tree_sha": "700ad72e9b2374304c565b4683cfd5def9bdeb2a",
+      "skill_blob_sha": "4217fb72888b64f74840a862559a9dac80cc3f0e",
+      "license": "MIT",
+      "canonical": {
+        "asset": "operational-resilience-and-recovery-feasibility.zip",
+        "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility.zip",
+          "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility.zip",
+          "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility.zip",
+          "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility.zip",
+          "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility.zip",
+          "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility.zip",
+          "sha256": "0a9db09b8648baa0694b2a2c001b77a57eca2c0dd33b2f0c089202a370216b49",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility-gemini.zip",
+          "sha256": "76041903cb241885409852f407a51a091f51d867ee1823631389d96eefbc338d",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED",
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility-m365.zip",
+          "sha256": "76041903cb241885409852f407a51a091f51d867ee1823631389d96eefbc338d",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility-m365.zip",
+          "sha256": "76041903cb241885409852f407a51a091f51d867ee1823631389d96eefbc338d",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "operational-resilience-and-recovery-feasibility-m365.zip",
+          "sha256": "76041903cb241885409852f407a51a091f51d867ee1823631389d96eefbc338d",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "cybersecurity-visibility-baseline-assurance",
+      "package_tree_sha": "4cceedd47a5ab2e235eda8ca0f3e2c8b7affd381",
+      "skill_blob_sha": "bbb2576ffde8b936f58ddba7fc58e9406b0e3289",
+      "license": "MIT",
+      "canonical": {
+        "asset": "cybersecurity-visibility-baseline-assurance.zip",
+        "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance.zip",
+          "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance.zip",
+          "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance.zip",
+          "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance.zip",
+          "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance.zip",
+          "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance.zip",
+          "sha256": "72df5d9f7e08bae17a9bcce23b4d74ace87c6a845704148f708e587c53c5452f",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance-gemini.zip",
+          "sha256": "c27c40808718cf143ef18d45824734c6e2b3d84ebfdd148bdb46b2d92c9008a1",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED",
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance-m365.zip",
+          "sha256": "c27c40808718cf143ef18d45824734c6e2b3d84ebfdd148bdb46b2d92c9008a1",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance-m365.zip",
+          "sha256": "c27c40808718cf143ef18d45824734c6e2b3d84ebfdd148bdb46b2d92c9008a1",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "cybersecurity-visibility-baseline-assurance-m365.zip",
+          "sha256": "c27c40808718cf143ef18d45824734c6e2b3d84ebfdd148bdb46b2d92c9008a1",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "data-protection-architecture-assessment",
+      "package_tree_sha": "0b096848bf1dc00d433f97ca855205483456c049",
+      "skill_blob_sha": "26f19bf9eae2747f650d9603b38fa504c113d599",
+      "license": "MIT",
+      "canonical": {
+        "asset": "data-protection-architecture-assessment.zip",
+        "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment.zip",
+          "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment.zip",
+          "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment.zip",
+          "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment.zip",
+          "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment.zip",
+          "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment.zip",
+          "sha256": "aaa54a0ce7abbeaf3d2b49eddeed97abe94e5b9eea64c46bffce935af9b16433",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment-gemini.zip",
+          "sha256": "d1c9c3a742e46a98c6ff9634e1235bd5202c452913d4c544268bc68384877d3d",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED",
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment-m365.zip",
+          "sha256": "d1c9c3a742e46a98c6ff9634e1235bd5202c452913d4c544268bc68384877d3d",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment-m365.zip",
+          "sha256": "d1c9c3a742e46a98c6ff9634e1235bd5202c452913d4c544268bc68384877d3d",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "data-protection-architecture-assessment-m365.zip",
+          "sha256": "d1c9c3a742e46a98c6ff9634e1235bd5202c452913d4c544268bc68384877d3d",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "exposure-and-remediation-evidence-assurance",
+      "package_tree_sha": "8c66d63e342b913ec05c7a60dc2b8a3bfa050d6b",
+      "skill_blob_sha": "073332bfd70f9809a8fa9056619cfa41ab962d38",
+      "license": "MIT",
+      "canonical": {
+        "asset": "exposure-and-remediation-evidence-assurance.zip",
+        "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance.zip",
+          "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance.zip",
+          "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance.zip",
+          "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance.zip",
+          "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance.zip",
+          "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance.zip",
+          "sha256": "7dfa2e633c9e43c1520a88528ff5145fe5415872989450ff92018e06919955ee",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance-gemini.zip",
+          "sha256": "f27166f12233ae434c7da02c88bbcb6adec44f86acd31f8b7ebf88479609b727",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance-m365.zip",
+          "sha256": "f27166f12233ae434c7da02c88bbcb6adec44f86acd31f8b7ebf88479609b727",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance-m365.zip",
+          "sha256": "f27166f12233ae434c7da02c88bbcb6adec44f86acd31f8b7ebf88479609b727",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "exposure-and-remediation-evidence-assurance-m365.zip",
+          "sha256": "f27166f12233ae434c7da02c88bbcb6adec44f86acd31f8b7ebf88479609b727",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "third-party-cybersecurity-dependency-assurance",
+      "package_tree_sha": "a221032613a231b4e3177f01f70d399f8e194e75",
+      "skill_blob_sha": "d87374decb2a1b90c326c4ad58b5d24917f77279",
+      "license": "MIT",
+      "canonical": {
+        "asset": "third-party-cybersecurity-dependency-assurance.zip",
+        "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance.zip",
+          "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance.zip",
+          "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance.zip",
+          "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance.zip",
+          "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance.zip",
+          "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance.zip",
+          "sha256": "8a133974b0251d2459018e084540f7bc9797f92a6ebb72672a3a4f7374b6e2d7",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance-gemini.zip",
+          "sha256": "4db28baaa9d4cf1c2f6c813ae1828a1055992d1e88788a2d4a8b28bd96fae14a",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED",
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance-m365.zip",
+          "sha256": "4db28baaa9d4cf1c2f6c813ae1828a1055992d1e88788a2d4a8b28bd96fae14a",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance-m365.zip",
+          "sha256": "4db28baaa9d4cf1c2f6c813ae1828a1055992d1e88788a2d4a8b28bd96fae14a",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "third-party-cybersecurity-dependency-assurance-m365.zip",
+          "sha256": "4db28baaa9d4cf1c2f6c813ae1828a1055992d1e88788a2d4a8b28bd96fae14a",
+          "blockers": [],
+          "warnings": [
+            "SCRIPT_RUNTIME_AND_PERMISSIONS_REQUIRE_HOST_TEST"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "cyber-incident-readiness-assessment",
+      "package_tree_sha": "0fdf905001f3c98e3ef936bc99d8e4c709ec9424",
+      "skill_blob_sha": "becfbeeaef40566356ddf47cf0f0a12504ec0c87",
+      "license": "MIT",
+      "canonical": {
+        "asset": "cyber-incident-readiness-assessment.zip",
+        "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment.zip",
+          "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment.zip",
+          "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment.zip",
+          "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment.zip",
+          "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment.zip",
+          "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment.zip",
+          "sha256": "bf265c1e418a5dee2ef1104bbf75c6e23d194787b67e9fb7392db9cde400e182",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment-gemini.zip",
+          "sha256": "8b193dc1185080b732b2f28d79a03cc5c6b3c95f3e7ec4ccd0ead55f8c1d3998",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment-m365.zip",
+          "sha256": "8b193dc1185080b732b2f28d79a03cc5c6b3c95f3e7ec4ccd0ead55f8c1d3998",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment-m365.zip",
+          "sha256": "8b193dc1185080b732b2f28d79a03cc5c6b3c95f3e7ec4ccd0ead55f8c1d3998",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "cyber-incident-readiness-assessment-m365.zip",
+          "sha256": "8b193dc1185080b732b2f28d79a03cc5c6b3c95f3e7ec4ccd0ead55f8c1d3998",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    },
+    {
+      "id": "agentic-ai-workflow-security-assessment",
+      "package_tree_sha": "b606f4c7995e65d5b322304445a33613de9f8bf0",
+      "skill_blob_sha": "90fec05b792ed107e128fe98927c1ba9ff40cfc3",
+      "license": "MIT",
+      "canonical": {
+        "asset": "agentic-ai-workflow-security-assessment.zip",
+        "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32"
+      },
+      "hosts": {
+        "github-copilot": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment.zip",
+          "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-code": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment.zip",
+          "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openai-codex": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment.zip",
+          "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-cli": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment.zip",
+          "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "hermes-agent": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment.zip",
+          "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "claude-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment.zip",
+          "sha256": "bb05eac59c669d663859eed216219c802f852f663e18c29e3ce22b1ec7766b32",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "gemini-apps": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment-gemini.zip",
+          "sha256": "809931603b19c2bf1553d60edb7c1ca059779b74a04e1981c58fa6c409984109",
+          "blockers": [],
+          "warnings": [
+            "NO_EXTERNAL_SCRIPT_REQUESTS_HOST_RUNTIME_NOT_TESTED"
+          ],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-copilot-chat": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment-m365.zip",
+          "sha256": "809931603b19c2bf1553d60edb7c1ca059779b74a04e1981c58fa6c409984109",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agent-builder": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment-m365.zip",
+          "sha256": "809931603b19c2bf1553d60edb7c1ca059779b74a04e1981c58fa6c409984109",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "m365-agents-toolkit": {
+          "status": "PACKAGE_READY",
+          "asset": "agentic-ai-workflow-security-assessment-m365.zip",
+          "sha256": "809931603b19c2bf1553d60edb7c1ca059779b74a04e1981c58fa6c409984109",
+          "blockers": [],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "chatgpt": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "HOST_UPLOAD_PROFILE_NOT_ASSESSED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        },
+        "openclaude-other": {
+          "status": "HOLD",
+          "asset": null,
+          "sha256": null,
+          "blockers": [
+            "EXACT_HOST_IDENTITY_NOT_ESTABLISHED"
+          ],
+          "warnings": [],
+          "behavior": "NOT_TESTED"
+        }
+      }
+    }
+  ]
+}
