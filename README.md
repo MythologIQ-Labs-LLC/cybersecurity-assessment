@@ -8,9 +8,9 @@ Security teams need to know what matters, which protections are supported by evi
 
 Start with the skill that matches your immediate decision. Read its instructions, use an appropriate host with approved access, and retain the evidence behind every finding.
 
-[![License: MIT](assets/badge-license.svg)](https://github.com/MythologIQ-Labs-LLC/cybersecurity-assessment/blob/main/LICENSE)
-[![Skills: 8 at v1.0.0](assets/badge-version.svg)](https://github.com/Knapp-Kevin/skillz/releases/tag/authored-38a37861b6c07434d69431b831023cd03216eadb)
-[![Qualification: static reference](assets/badge-scope.svg)](https://github.com/Knapp-Kevin/skillz/issues/1066)
+[![License: MIT](https://img.shields.io/badge/license-MIT-176e76)](https://github.com/MythologIQ-Labs-LLC/cybersecurity-assessment/blob/main/LICENSE)
+[![Skills: 8 at v1.0.0](https://img.shields.io/badge/8%20skills-v1.0.0-176e76)](https://github.com/Knapp-Kevin/skillz/releases/tag/authored-38a37861b6c07434d69431b831023cd03216eadb)
+[![Qualification: static reference](https://img.shields.io/badge/qualification-static%20reference-344b64)](https://github.com/Knapp-Kevin/skillz/issues/1066)
 
 ## On this page
 

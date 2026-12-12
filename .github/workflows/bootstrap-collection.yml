@@ -39,6 +39,10 @@ jobs:
           for f in check_readme.py profile_acceptance.py delivery_preflight.py; do
             curl -fLsS --max-time 30 "https://raw.githubusercontent.com/Knapp-Kevin/skillz/38a37861b6c07434d69431b831023cd03216eadb/skills/authored/repository-readme-architect/scripts/$f" -o "$RUNNER_TEMP/readme-architect/$f"
           done
+          for badge in "https://img.shields.io/badge/license-MIT-176e76" "https://img.shields.io/badge/8%20skills-v1.0.0-176e76" "https://img.shields.io/badge/qualification-static%20reference-344b64"; do
+            curl -fLsS --max-time 20 "$badge" -o "$RUNNER_TEMP/badge.svg"
+            grep -q '<svg' "$RUNNER_TEMP/badge.svg"
+          done
           python3 -B "$RUNNER_TEMP/readme-architect/check_readme.py" --root . --readme README.md
           python3 -B "$RUNNER_TEMP/readme-architect/profile_acceptance.py" --root . --readme README.md --contract docs/readme-quality-profile.json --profile platinum > "$RUNNER_TEMP/profile.json" || true
           cat "$RUNNER_TEMP/profile.json"
