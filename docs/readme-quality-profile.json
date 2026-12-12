@@ -19,11 +19,11 @@
     {
       "path": "assets/banner.png",
       "status": "newly-committed",
-      "owner": "MythologIQ Labs, authorized current silver emblem and new project composition",
+      "owner": "MythologIQ Labs; AI-assisted project artwork referencing the authorized current silver emblem",
       "purpose": "Project-specific README banner",
       "alt": "MythologIQ Labs Cybersecurity Assessment: evidence-driven discovery, assurance and resilience",
       "replacement": "Rebind exact bytes and owner approval if changed",
-      "sha256": "ee3be4c9380a87b05d4315d1ae9e3adef09856e2f64f31654e7d191819085133"
+      "sha256": "3ad13aca2470a5ecb20d4c1ebaaded25450fb094c0c19ec4034b6fbf4832484c"
     }
   ]
 }

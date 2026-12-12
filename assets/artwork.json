@@ -9,15 +9,15 @@
     },
     {
       "path": "assets/banner.png",
-      "bytes": 164089,
-      "sha256": "ee3be4c9380a87b05d4315d1ae9e3adef09856e2f64f31654e7d191819085133",
+      "bytes": 1199370,
+      "sha256": "3ad13aca2470a5ecb20d4c1ebaaded25450fb094c0c19ec4034b6fbf4832484c",
       "width": 1800,
       "height": 600
     },
     {
       "path": "assets/social-preview.jpg",
-      "bytes": 101682,
-      "sha256": "25c60051ad4f37a076afdae82d2ff9541334e7de8affc85dfe117a7c21fc90ad",
+      "bytes": 322003,
+      "sha256": "11f622e74e3ae3ebe51056acbee8959f2199fecc389890211a3c36ab3a5ce927",
       "width": 1280,
       "height": 640
     }
