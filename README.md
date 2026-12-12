@@ -39,7 +39,7 @@ These are potential outputs, not guaranteed findings. Start with a specific deci
 
 ## Start here
 
-1. Choose a skill from the table below and read its `SKILL.md`, including its trigger, inputs and authority boundaries.
+1. Choose a skill from the index below and read its `SKILL.md`, including its trigger, inputs and authority boundaries.
 2. Download the pinned ZIP, or copy the complete corresponding directory from [skills](skills/). Keep its supporting files and license intact. Consult the [host matrix](docs/compatibility.md) before loading a package into an AI host.
 3. Begin with a fictional or sanitized evidence set, an explicitly authorized scope and a defined decision. For a first assessment, open the [worked discovery example](docs/first-assessment.md).
 4. Compare the result with the supplied evidence. A useful first result is a scoped finding or evidence gap with an accountable owner and a traceable reason, not a generic security score.
@@ -49,18 +49,31 @@ No scanner, agent service, API key or mandatory companion skill is required to r
 
 ## The eight skills
 
-Choose by decision, not by sequence. Each package is standalone; related packages are optional, not dependencies. All downloads below are pinned to the same qualified upstream source snapshot.
+Choose by decision, not by sequence. Each package is standalone; related packages are optional, not dependencies. Select a skill name to read its instructions. Each download is pinned to the same qualified upstream source snapshot.
 
-| Skill | Decision it supports | Source / ZIP |
-| --- | --- | --- |
-| **C1 · Critical Business Infrastructure Discovery** | Identify essential services, assets and dependencies that require protection. | [Read](skills/critical-business-infrastructure-discovery/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/critical-business-infrastructure-discovery.zip) |
-| **C2 · Operational Resilience and Recovery Feasibility** | Evaluate continuity and recovery claims against approved tolerances. | [Read](skills/operational-resilience-and-recovery-feasibility/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/operational-resilience-and-recovery-feasibility.zip) |
-| **C3 · Cybersecurity Visibility Baseline Assurance** | Reconcile a baseline with current authorized observations and gaps. | [Read](skills/cybersecurity-visibility-baseline-assurance/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/cybersecurity-visibility-baseline-assurance.zip) |
-| **C4 · Data Protection Architecture Assessment** | Assess protection evidence against approved data handling requirements. | [Read](skills/data-protection-architecture-assessment/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/data-protection-architecture-assessment.zip) |
-| **C5 · Exposure and Remediation Evidence Assurance** | Review supplied exposure findings and evidence of remediation closure. | [Read](skills/exposure-and-remediation-evidence-assurance/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/exposure-and-remediation-evidence-assurance.zip) |
-| **C6 · Third-Party Cybersecurity Dependency Assurance** | Evaluate supplier security evidence against approved obligations. | [Read](skills/third-party-cybersecurity-dependency-assurance/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/third-party-cybersecurity-dependency-assurance.zip) |
-| **C7 · Cyber Incident Readiness Assessment** | Review pre-incident authority, coordination and preparedness evidence. | [Read](skills/cyber-incident-readiness-assessment/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/cyber-incident-readiness-assessment.zip) |
-| **C8 · Agentic AI Workflow Security Assessment** | Reconcile supplied evidence against approved workflow security invariants. | [Read](skills/agentic-ai-workflow-security-assessment/SKILL.md) · [Download](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/agentic-ai-workflow-security-assessment.zip) |
+- **[C1 · Critical Business Infrastructure Discovery](skills/critical-business-infrastructure-discovery/SKILL.md)**  
+  Identify essential services, assets and dependencies that require protection. [Download C1 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/critical-business-infrastructure-discovery.zip).
+
+- **[C2 · Operational Resilience and Recovery Feasibility](skills/operational-resilience-and-recovery-feasibility/SKILL.md)**  
+  Evaluate continuity and recovery claims against approved tolerances. [Download C2 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/operational-resilience-and-recovery-feasibility.zip).
+
+- **[C3 · Cybersecurity Visibility Baseline Assurance](skills/cybersecurity-visibility-baseline-assurance/SKILL.md)**  
+  Reconcile a baseline with current authorized observations and gaps. [Download C3 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/cybersecurity-visibility-baseline-assurance.zip).
+
+- **[C4 · Data Protection Architecture Assessment](skills/data-protection-architecture-assessment/SKILL.md)**  
+  Assess protection evidence against approved data handling requirements. [Download C4 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/data-protection-architecture-assessment.zip).
+
+- **[C5 · Exposure and Remediation Evidence Assurance](skills/exposure-and-remediation-evidence-assurance/SKILL.md)**  
+  Review supplied exposure findings and evidence of remediation closure. [Download C5 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/exposure-and-remediation-evidence-assurance.zip).
+
+- **[C6 · Third-Party Cybersecurity Dependency Assurance](skills/third-party-cybersecurity-dependency-assurance/SKILL.md)**  
+  Evaluate supplier security evidence against approved obligations. [Download C6 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/third-party-cybersecurity-dependency-assurance.zip).
+
+- **[C7 · Cyber Incident Readiness Assessment](skills/cyber-incident-readiness-assessment/SKILL.md)**  
+  Review pre-incident authority, coordination and preparedness evidence. [Download C7 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/cyber-incident-readiness-assessment.zip).
+
+- **[C8 · Agentic AI Workflow Security Assessment](skills/agentic-ai-workflow-security-assessment/SKILL.md)**  
+  Reconcile supplied evidence against approved workflow security invariants. [Download C8 ZIP](https://github.com/Knapp-Kevin/skillz/releases/download/authored-38a37861b6c07434d69431b831023cd03216eadb/agentic-ai-workflow-security-assessment.zip).
 
 ## Assessment approach
 
