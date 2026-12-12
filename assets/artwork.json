@@ -1,23 +1,23 @@
 {
   "assets": [
     {
-      "path": "assets/mythologiq-header-logo.webp",
-      "bytes": 38324,
-      "sha256": "265abfd276426b36f248957b4ad6d1c8924d44c01f9039f0d99986e68cfaaff0",
-      "width": 1193,
-      "height": 151
+      "path": "assets/mythologiq-silver-concept.webp",
+      "bytes": 28744,
+      "sha256": "c0141a60b03cc6b96750cb17ac3b8ca77b5d650539787cdf8fb83ef7ce9694b2",
+      "width": 768,
+      "height": 512
     },
     {
       "path": "assets/banner.png",
-      "bytes": 129515,
-      "sha256": "12db1170d244b440ef4c80b5f6dcddd1940eea84f51e170e905737435546a6a4",
+      "bytes": 164089,
+      "sha256": "ee3be4c9380a87b05d4315d1ae9e3adef09856e2f64f31654e7d191819085133",
       "width": 1800,
       "height": 600
     },
     {
       "path": "assets/social-preview.jpg",
-      "bytes": 135743,
-      "sha256": "17dece0425cc477a1937ea166930d736f3ca58f8789fee5925c546d7d5285902",
+      "bytes": 101682,
+      "sha256": "25c60051ad4f37a076afdae82d2ff9541334e7de8affc85dfe117a7c21fc90ad",
       "width": 1280,
       "height": 640
     }
