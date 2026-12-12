@@ -6,7 +6,10 @@ Security teams need to know what matters, which protections are supported by evi
 
 **Cybersecurity Assessment** is an open-source collection of eight independently usable AI-assisted assessment skills. Each provides a structured way to review authorized evidence, document gaps and identify the next question an accountable owner should answer.
 
-Start with the skill that matches your immediate decision. Read its instructions, use an appropriate host with approved access, and retain the evidence behind every finding.
+> [!IMPORTANT]
+> **A starting point for the cybersecurity conversation, not its conclusion.** These skills help people use AI to initiate or continue a security investigation, build awareness, surface evidence gaps and ask better questions. They are deliberately bounded, not an exhaustive assessment methodology. Even using all eight skills does not guarantee coverage of every relevant threat, asset, dependency, control, investigation step or organizational risk. An AI-generated result is a contribution to the conversation, not a definitive security judgment.
+
+Start with the skill that matches your immediate decision. Read its instructions, use an appropriate host with approved access, and retain the evidence behind every finding. Involve accountable owners and qualified security professionals to challenge the results, broaden the inquiry where needed and determine appropriate next steps.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-176e76)](https://github.com/MythologIQ-Labs-LLC/cybersecurity-assessment/blob/main/LICENSE)
 [![Skills: 8 at v1.0.0](https://img.shields.io/badge/8%20skills-v1.0.0-176e76)](https://github.com/Knapp-Kevin/skillz/releases/tag/authored-38a37861b6c07434d69431b831023cd03216eadb)
@@ -27,6 +30,7 @@ Start with the skill that matches your immediate decision. Read its instructions
 2. Download the pinned ZIP, or copy the complete corresponding directory from [skills](skills/). Keep its supporting files and license intact. Consult the [host matrix](docs/compatibility.md) before loading a package into an AI host.
 3. Begin with a fictional or sanitized evidence set, an explicitly authorized scope and a defined decision. For a first assessment, open the [worked discovery example](docs/first-assessment.md).
 4. Compare the result with the supplied evidence. A useful first result is a scoped finding or evidence gap with an accountable owner and a traceable reason, not a generic security score.
+5. Continue the conversation: challenge assumptions, identify what was not examined, seek corroborating evidence and decide which additional investigations require human expertise or separate authorization.
 
 No scanner, agent service, API key or mandatory companion skill is required to read the source. Loading or executing anything in a host is a separate, host-specific action. Do not grant permissions simply because a skill asks for evidence.
 
@@ -51,7 +55,9 @@ Choose by decision, not by sequence. Each package is standalone; related package
 - **Evaluate:** review evidence of resilience, visibility, data protection, exposures and external dependencies.
 - **Prepare:** assess readiness for incidents and the security of AI-assisted workflows.
 
-This is a suggested decision map, not a mandatory workflow or a claim of dependency. Every assessment should distinguish facts, gaps, unknowns, scope limits and owner decisions. A missing observation is not evidence that a protection works.
+This is a suggested decision map, not a mandatory workflow, a claim of dependency or a complete inventory of cybersecurity concerns. Every assessment should distinguish facts, gaps, unknowns, scope limits and owner decisions. A missing observation is not evidence that a protection works; a skill's silence is not evidence that a risk is absent. AI may overlook relevant evidence, produce incorrect conclusions or fail to recognize that its inputs are incomplete.
+
+Treat findings as leads for further inquiry. Corroborate them with authoritative evidence, question whether the original scope was sufficient, and record unresolved matters for follow-up. Use additional methods, specialists and approved testing as the organization's environment and risks warrant. Neither a completed skill nor a completed collection establishes that the investigation is complete.
 
 > [!IMPORTANT]
 > These are defensive, read-only assessment reference packages. They do not authorize scanning, exploitation, live incident response, data collection outside approved scope, operational changes or disclosure. They are not a certification framework, a substitute for qualified security professionals, or proof of compliance or security effectiveness.
